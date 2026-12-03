@@ -37,4 +37,6 @@ fill(103-mouseX,+mouseY,mouseX-mouseY)//fill és omplir de color el que hi ha a 
   arc(mouseX-50,mouseY-40,60,35+h/4,PI,0);//cella esquerra
   strokeWeight(3)
   line(mouseX+25,mouseY-55,mouseX+75,mouseY-55);//cella dreta: els dos primers números són la X 
+     fill(mouseX+20, mouseY-100, 38);//color de la nariz
+  triangle(mouseX,mouseY-5,mouseX-12,mouseY+20,mouseX+12,mouseY+20);//nariz
 }
